@@ -1,0 +1,15 @@
+stepdefinitions\LoginSteps.class
+pages\LoginPage.class
+java_practice\Practice.class
+java_practice\Practice4.class
+java_practice\Test1.class
+api\BaseClass.class
+java_practice\Assignment.class
+java_practice\Listeners.class
+base\BaseTest.class
+java_practice\Practice2.class
+java_practice\Practice8.class
+api\PostsAPITest.class
+java_practice\Practice1.class
+hooks\Hooks.class
+runner\TestRunner.class
